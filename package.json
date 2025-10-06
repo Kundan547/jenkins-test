@@ -1,0 +1,13 @@
+{
+  "name": "hello-jenkins",
+  "version": "1.0.0",
+  "description": "Simple Node.js app to test Jenkins Git tag pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
